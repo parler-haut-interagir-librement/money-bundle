@@ -1,4 +1,4 @@
-<!-- phil-dev source-sha256=43407b9592063d2c6440de03bcd7c6182dae3ff5e2d5c6611d731628d9055d87 -->
+<!-- phil-dev source-sha256=960ac19faf727106a96e720e16646b875db20640a1a4800a8367f23c50cd11db -->
 # Installation
 
 ## Prérequis
@@ -13,6 +13,8 @@
 | `symfony/intl` | ^8.2 | Les données des devises : les codes qui existent, et leurs noms dans un choix |
 | `symfony/options-resolver` | ^8.2 | Les options de `MoneyType` |
 | `symfony/config`, `symfony/dependency-injection` | ^8.2 | La classe du bundle est un `AbstractBundle` |
+| `symfony/translation` | ^8.2 | Le `LocaleSwitcher`, dont `format_money` suit la locale, et qui rend sa locale à la page après une sous-requête |
+| `symfony/translation-contracts` | ^3.8 | La locale courante de `format_money`, lue à partir du `LocaleSwitcher` |
 
 Facultatifs, chacun enregistré seulement lorsque son paquet est installé :
 

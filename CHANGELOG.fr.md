@@ -1,4 +1,4 @@
-<!-- phil-dev source-sha256=21ad068e001c0dc9351824e7d3eadb698bbec487ade9eeb1aaa50a0d9d3826d1 -->
+<!-- phil-dev source-sha256=60242e27933d126e108355930372ae15b3bcd2734e23abd07bbab2ef3379a2c0 -->
 # Journal des modifications
 
 [English](CHANGELOG.md)
@@ -9,7 +9,21 @@ Les mises à jour suivent les principes de [Keep a CHANGELOG](https://keepachang
 
 ## Non publié
 
-La prochaine version est la 0.2.0-alpha.
+La prochaine version est la 0.2.1-alpha.
+
+### Modifié
+
+- `symfony/translation` est exigé, et non plus suggéré : son `LocaleSwitcher`, dont `format_money` suit la locale quand
+  on ne lui en donne aucune, est toujours là pour rendre sa locale à la page après une sous-requête. La locale par
+  défaut de PHP ne sert plus qu'à une application qui désactive le traducteur.
+
+### Corrigé
+
+- `format_money` sans locale met en forme dans la locale courante du `LocaleSwitcher` de Symfony, et dans la locale par
+  défaut de PHP seulement sans lui : une sous-requête dans une autre langue, qui laisse derrière elle la locale par
+  défaut de PHP, ne change plus la langue du reste de la page. `symfony/translation-contracts` est exigé.
+
+## 0.2.0-alpha - 2026-12-01
 
 ### Ajouté
 
