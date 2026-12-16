@@ -1,4 +1,4 @@
-<!-- phil-dev source-sha256=60242e27933d126e108355930372ae15b3bcd2734e23abd07bbab2ef3379a2c0 -->
+<!-- phil-dev source-sha256=08760d2424874d73d877c0f17a4abd4f6a295f413d21d7b78d6d440089b44cdd -->
 # Journal des modifications
 
 [English](CHANGELOG.md)
@@ -7,9 +7,19 @@ Tous les changements notables de `phil/money-bundle` sont consignés dans ce fic
 
 Les mises à jour suivent les principes de [Keep a CHANGELOG](https://keepachangelog.com/).
 
-## Non publié
+## 0.2.2-alpha - 2026-12-16
 
-La prochaine version est la 0.2.1-alpha.
+### Modifié
+
+- Exige `phil/money` 0.2, la version mineure publiée le 2026-12-15, et aucune plus ancienne.
+
+### Sécurité
+
+- Exige `symfony/form` et `symfony/validator` en 8.2.2 : les versions de sécurité de Symfony du 2026-12-16 corrigent les
+  avis sur les versions antérieures, qui ne sont plus acceptées. Les avis corrigés : `symfony/form` `CVE-2026-151734` et
+  `CVE-2026-149616` ; `symfony/validator` `CVE-2026-151738` (élevé).
+
+## 0.2.1-alpha - 2026-12-02
 
 ### Modifié
 
