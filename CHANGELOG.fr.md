@@ -1,4 +1,4 @@
-<!-- phil-dev source-sha256=08760d2424874d73d877c0f17a4abd4f6a295f413d21d7b78d6d440089b44cdd -->
+<!-- phil-dev source-sha256=c87cec015e7280f73b3d2461999586c4716dd599d7b184a84c76ddb6a2c8e5b3 -->
 # Journal des modifications
 
 [English](CHANGELOG.md)
@@ -6,6 +6,14 @@
 Tous les changements notables de `phil/money-bundle` sont consignés dans ce fichier.
 
 Les mises à jour suivent les principes de [Keep a CHANGELOG](https://keepachangelog.com/).
+
+## 0.2.3-alpha - 2026-12-22
+
+### Sécurité
+
+- Refuse `twig/twig` avant la 3.32.1 quand il est installé : la version de sécurité de Twig du 2026-12-21 corrige les
+  avis sur les versions antérieures, qui ne sont plus acceptées. Les avis corrigés : `CVE-2026-156287` (élevé),
+  `CVE-2026-156288`, `CVE-2026-156285` et `CVE-2026-156286`.
 
 ## 0.2.2-alpha - 2026-12-16
 
